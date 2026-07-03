@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="search-box">
+           <input type="text" id="cityInput" placeholder="Enter city name">
+           <button onclick="getWeather()">Search</button>
+        </div>
+
+        <div class="weather-card">
+
+            <h2 class="city" id="city">Chandigarh</h2>
+
+            <div class="weather-icon" id="icon">☀️</div>
+
+            <h1 class="temperature" id="temp">28°C</h1>
+
+            <p class="condition" id="condition">Sunny</p>
+
+            <div class="weather-details">
+
+                <div class="detail-box">
+                    <h3 id="humidity">60%</h3>
+                    <p>Humidity</p>
+                </div>
+
+                <div class="detail-box">
+                    <h3 id="wind">12 km/h</h3>
+                    <p>Wind</p>
+                </div>
+
+                <div class="detail-box">
+                    <h3 id="pressure">1012 hPa</h3>
+                    <p>Pressure</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="forecast">
+
+            <div class="day">
+                <h4>Mon</h4>
+                <p>30°C</p>
+            </div>
+
+            <div class="day">
+                <h4>Tue</h4>
+                <p>29°C</p>
+            </div>
+
+            <div class="day">
+                <h4>Wed</h4>
+                <p>27°C</p>
+            </div>
+
+            <div class="day">
+                <h4>Thu</h4>
+                <p>31°C</p>
+            </div>
+
+            <div class="day">
+                <h4>Fri</h4>
+                <p>26°C</p>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
